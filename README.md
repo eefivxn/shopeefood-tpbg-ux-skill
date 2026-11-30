@@ -1,4 +1,4 @@
-> **Live Demo Aplikasi:** [Buka Aplikasi Web](DEPLOYMENT_URL_HERE)
+> **Live Demo Aplikasi:** [Buka Aplikasi Web](https://shopeefood-tpbg-ux-skill.vercel.app)
 
 ## Indeks Spesifikasi UX Skill
 
