@@ -10,6 +10,13 @@
 | [`ACCEPTANCE-CRITERIA.md`](./ACCEPTANCE-CRITERIA.md) | 43 kriteria penerimaan (`AC-01.1`–`AC-05.7`), `DoD-01`–`DoD-12`, panduan skenario `TS-01`–`TS-08`, dan matriks traceability |
 | [`agent.md`](./agent.md) | Kontrak pengembangan, amandemen Level 0 (`F-01`–`F-27`), larangan keras, dan gerbang verifikasi |
 
+## Dokumentasi Perbandingan (PRD Only vs. PRD + UX Skill)
+
+Lihat dokumentasi perbandingan lengkap antara pendekatan **PRD Only** dan **PRD + UX Skill** pada [`COMPARISON.md`](./COMPARISON.md):
+
+- **Versi Pembanding (PRD Only):** [`eefivxn/shopeefood-hidden-costs-prd`](https://github.com/eefivxn/shopeefood-hidden-costs-prd) ([Live Website](https://shopeefood-hidden-costs-prd.vercel.app))
+- **Analisis Head-to-Head & Hasil Usability Testing:** [`COMPARISON.md`](./COMPARISON.md)
+
 ---
 
 # Product Requirements Document (PRD)
